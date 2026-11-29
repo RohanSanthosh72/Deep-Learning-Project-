@@ -1,4 +1,4 @@
-# 🍎 Pomegranate Growth Stage Classification
+#  Pomegranate Growth Stage Classification
 
 ## Project Overview
 A deep learning-based computer vision project for classifying pomegranate growth stages into five categories: **Bud, Early-Fruit, Flower, Mid-growth, and Ripe**.
